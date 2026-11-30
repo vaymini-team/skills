@@ -1,9 +1,17 @@
-﻿
-# VayMini skills publication
+# VayMini skills
 
-The private target is vaymini-team/skills. This checkout contains the exact approved packages, expanded sources, historical archives, and a checksum inventory. The standalone End-to-End Implementation v30.4.2 ZIP uses the owner-approved SHA-256. Its separately packed bundled copy is retained in packages/history.
+This repository stages versioned skill releases for the private GitHub repository [vaymini-team/skills](https://github.com/vaymini-team/skills). Use [RELEASES.json](RELEASES.json) to find the approved version, installable ZIP, and package SHA-256 for each skill.
 
-For an authorized skill release, create a new versioned folder and ZIP, update RELEASES.json and SHA256SUMS, and run the skill's focused regression tests. Commit on skills-dev. Run tools/publish-skills.ps1 with -Cache pointing to the installed package cache. It verifies privacy, checksums and preservation of published releases, publishes the same commit to DEV, TEST and PROD in order, verifies each remote head, then synchronizes the local cache. Use -Bootstrap only for the first release. Advance master under GitHub's configured protection.
+| Skill | Approved release |
+| --- | --- |
+| Agent Notifier Run | [1.8.7](skills/agent-notifier-run/releases/1.8.7/SKILL.md) |
+| End-to-End Implementation | [30.4.2](skills/end-to-end-implementation/releases/30.4.2/SKILL.md) |
+| Ticket Creation | [1.3.3](skills/ticket-creation/releases/1.3.3/SKILL.md) |
 
-Use tools/skills-release.ps1 -Action Resolve -Commit FULL_SHA -Skill SKILL_ID -Version VERSION to resolve private links and the expected package hash from an approved commit. Verify the downloaded package against that hash. The currently installed Agent Notifier requires separate integration to call this resolver automatically.
+Expanded releases live under `skills/<skill-id>/releases/<version>/`. Installable archives live under `packages/`. Superseded archives and alternate package builds are retained under `packages/history/`. [SHA256SUMS](SHA256SUMS) records the file digests. The approved standalone End-to-End Implementation ZIP and its separately packed Run Skill copy have distinct archive hashes.
 
+- [Release and synchronization guide](docs/release-workflow.md)
+- [Pinning and retrieving skills](docs/pinned-retrieval.md)
+- [Repository policy](AGENTS.md)
+
+**Publication status:** The four branch refs are staged locally. GitHub repository creation, remote publication, and `master` protection are pending. The commit-pinned resolver and package cache tools are available in this checkout. Agent Notifier's runtime integration remains pending.
