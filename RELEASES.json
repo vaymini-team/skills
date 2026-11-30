@@ -41,6 +41,14 @@
       "entrypoint": "skills/agent-notifier-run/releases/1.8.9/SKILL.md",
       "package_path": "packages/agent-notifier-run-skill-v1.8.9.zip",
       "package_sha256": "ed3fe3593d7b83f351d21f5fe2fe48a501a63109521223ca5ded2e7ab173ae6a"
+    },
+    {
+      "skill_id": "agent-notifier-run",
+      "version": "1.9.0",
+      "source_path": "skills/agent-notifier-run/releases/1.9.0/",
+      "entrypoint": "skills/agent-notifier-run/releases/1.9.0/SKILL.md",
+      "package_path": "packages/agent-notifier-run-skill-v1.9.0.zip",
+      "package_sha256": "79b6775fb5737b2cccaea9d63b6a35679691659270d1ac3c96f13f483f3d98a6"
     }
   ]
 }
