@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ticket-lifecycle",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "ticket",
+    "repository",
+    "owner",
+    "stage",
+    "boundary"
+  ],
+  "properties": {
+    "ticket": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "repository": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "owner": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "stage": {
+      "enum": [
+        "BACKLOG",
+        "DEV",
+        "TEST",
+        "AWAITING_RELEASE_APPROVAL",
+        "PROD",
+        "MASTER_SYNC",
+        "CLOSED"
+      ]
+    },
+    "boundary": {
+      "enum": [
+        "DEV",
+        "TEST",
+        "FULL"
+      ]
+    }
+  }
+}

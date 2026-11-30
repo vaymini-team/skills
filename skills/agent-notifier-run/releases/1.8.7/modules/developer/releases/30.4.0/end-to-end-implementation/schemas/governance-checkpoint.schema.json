@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "governance-checkpoint",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "task_id",
+    "sequence",
+    "policy_source",
+    "policy_version",
+    "policy_digest",
+    "repository",
+    "ticket",
+    "owner",
+    "stage",
+    "boundary",
+    "candidate_revision",
+    "artifact",
+    "candidate_tickets",
+    "session_id",
+    "owner_generation"
+  ],
+  "properties": {
+    "task_id": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "policy_source": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "policy_version": {
+      "const": "12.0.0"
+    },
+    "policy_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "repository": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "ticket": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "owner": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "stage": {
+      "enum": [
+        "BACKLOG",
+        "DEV",
+        "TEST",
+        "AWAITING_RELEASE_APPROVAL",
+        "PROD",
+        "MASTER_SYNC",
+        "CLOSED"
+      ]
+    },
+    "boundary": {
+      "enum": [
+        "DEV",
+        "TEST",
+        "FULL"
+      ]
+    },
+    "candidate_revision": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^([0-9a-f]{40}|[0-9a-f]{64})$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "artifact": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        }
+      ]
+    },
+    "candidate_tickets": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "uniqueItems": true
+    },
+    "session_id": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "owner_generation": {
+      "type": "integer",
+      "minimum": 1
+    }
+  }
+}

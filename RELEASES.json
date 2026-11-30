@@ -1,0 +1,30 @@
+﻿{
+    "repository":  "vaymini-team/skills",
+    "visibility":  "private",
+    "releases":  [
+                     {
+                         "skill_id":  "agent-notifier-run",
+                         "version":  "1.8.7",
+                         "source_path":  "skills/agent-notifier-run/releases/1.8.7/",
+                         "entrypoint":  "skills/agent-notifier-run/releases/1.8.7/SKILL.md",
+                         "package_path":  "packages/agent-notifier-run-skill-v1.8.7.zip",
+                         "package_sha256":  "96f9c2f6f2a95a689803a5edbbf60dab4c283c6279b730aa886f7f17215a7e10"
+                     },
+                     {
+                         "skill_id":  "end-to-end-implementation",
+                         "version":  "30.4.2",
+                         "source_path":  "skills/end-to-end-implementation/releases/30.4.2/",
+                         "entrypoint":  "skills/end-to-end-implementation/releases/30.4.2/SKILL.md",
+                         "package_path":  "packages/end-to-end-implementation-v30.4.2.zip",
+                         "package_sha256":  "92071624d08320c2fa9832546c7322b21340cec732bf4e614ec384a76e51f49b"
+                     },
+                     {
+                         "skill_id":  "ticket-creation",
+                         "version":  "1.3.3",
+                         "source_path":  "skills/ticket-creation/releases/1.3.3/",
+                         "entrypoint":  "skills/ticket-creation/releases/1.3.3/SKILL.md",
+                         "package_path":  "packages/ticket-creation-skill-v1.3.3.zip",
+                         "package_sha256":  "c2a379b176adbe82c3d41562495bac52daf47d3fe3d4876131cfaa5d7d7e08bb"
+                     }
+                 ]
+}
