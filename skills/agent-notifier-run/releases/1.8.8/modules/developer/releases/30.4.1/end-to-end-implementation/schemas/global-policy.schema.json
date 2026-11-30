@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "global-policy",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "policy_source",
+    "policy_version",
+    "policy_digest",
+    "project",
+    "repository",
+    "branches",
+    "approval_ref"
+  ],
+  "properties": {
+    "policy_source": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "policy_version": {
+      "const": "12.0.0"
+    },
+    "policy_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "project": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "repository": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "branches": {
+      "type": "object",
+      "required": [
+        "DEV",
+        "TEST",
+        "PROD",
+        "MASTER"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "DEV": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "TEST": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "PROD": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "MASTER": {
+          "const": "master"
+        }
+      }
+    },
+    "approval_ref": {
+      "type": "string",
+      "pattern": "\\S"
+    }
+  }
+}
