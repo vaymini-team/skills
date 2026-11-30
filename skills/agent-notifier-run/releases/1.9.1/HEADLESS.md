@@ -1,0 +1,113 @@
+# Headless operations — v1.9.1
+
+Use the installed Agent Notifier commands first. The isolated TEST command reference is `154023b6ddc092d5178601d500ba6644d986edc2`; check the intended installation's actual version and current documentation before using commands. This skill is an operator procedure, not a resident installer. Under the skill, authorized pulls/source synchronization of Agent Notifier automatically include installing and restarting/reloading the affected selected runtime as needed, per [AUTO-INSTALL.md](AUTO-INSTALL.md), unless explicitly source-only or no-restart. No new dispatch authority is implied.
+
+
+## One-command runs
+
+From the installed Agent Notifier dashboard, use **Run TEST** in Overview. **Run PROD** is reserved for future work. In FAST headless mode, submit a single command and let the controller coordinate the isolated services and Supervisor.
+
+```powershell
+node notifyctl.js run start --instance TEST --mode FAST --tickets 1
+node notifyctl.js run status --instance TEST
+node notifyctl.js run stop --instance TEST
+node notifyctl.js run resume --instance TEST
+```
+
+For exact existing TEST selection, use `--issue-ids` with a comma-separated list of open sandbox issues. Otherwise the fresh TEST run creates its selected ticket count. Choose Developer role IDs with `--developers`, configure `--concurrency` and the optional `--qa`, `--parallel`, and `--reviewer` controls, and set `--target-minutes` or `--max-minutes` when the default 10 and 20 minutes differ from the owner?s request. Use `--out` for a new ZIP path in the approved temporary workspace. Choose `--detach` only when a separate monitoring command or dashboard interaction is intended. The dashboard always offers the retained ZIP when available.
+
+Do not repeat restart, reset, setup, board changes, or dispatch manually after acceptance. Observe the persisted run and use its Stop or Resume operation. A fresh TEST run archives prior evidence and retains the explicitly selected open issues. The final report measures elapsed wall time through cleanup and archive creation. Treat any hold, timeout, missing receipt or diagnostic failure as an incomplete run. Preserve uncertain effects and let the Supervisor reconcile original receipts.
+
+QA OFF still requires passing tests for the exact Developer candidate. Reviewer Mode is an optional scheduling preference. TEST Automatic and At end do not make independent reviews mandatory when the pilot has no independent-review requirement. TEST OFF disables the pilot review gate for the selected run.
+
+The controller pins the official `agent-notifier-test` revision once for the saved run. The native resume guard checks the same active run again immediately before dispatch. The diagnostic ZIP includes the selected tickets? test results, merge SHAs, issue closure, board readback and cleanup evidence.
+
+## FAST operating rules
+- Execute the requested operation directly after a brief instance/scope check. Do not repeat resolved questions, perform a full repository review, run `doctor`, launch unrelated tests, or build another controller for routine operations.
+- Use the existing installation and credential wrapper. For TEST run from the dedicated Supervisor installation; update its configured Observer to matching source before restart. For PROD use only the installed production directory. Never infer instance identity from a port alone. Use `--instance TEST` or `--instance PROD` for the new owner commands; never substitute another instance on failure.
+- Headless means no Agent Notifier dashboard interaction is needed. The selected browser Developer route still needs its existing browser, authenticated session and pairing. Do not switch to native/API developers without authority.
+- STATUS is read-only. Only change settings, restart, reset or create tickets when covered by the resolved request. Use the new CLI rather than editing JSON, manually killing processes or constructing API calls. Preserve the original run, credentials, authorization rules and evidence. Older installations: use only verified supported legacy commands; report unsupported features, do not invent them.
+
+The TEST isolation check makes one public read-only exception for vaymini-team/skills. It accepts that exact public repository only after GitHub denies the sandbox credential access to Git?s push endpoint. Other repositories, private production access, and ambiguous permission results still fail verification. Do not add the skills repository to the sandbox allowlist. If the proof fails, keep dispatch paused.
+
+## Restart and readiness (works with services stopped)
+
+For role-based agent commands, exact-tab focus, pairing and extension checks, see [PRODUCT-SYNC.md](PRODUCT-SYNC.md). Use `agent list`, `agent show <id>` and `agent backup-check`, not legacy `brain` examples. `browser focus --developer <role-id>` restores the bound window/tab independently of ticket stage and Send; Playwright `browser select` checks composer readiness separately. Use verified actual role IDs and explicit instance/port.
+From the intended installation, run the applicable sequence when restart is authorized (including the scoped automatic post-pull installation). First install the matching source and extension package as described in AUTO-INSTALL.md; restart alone does not copy code:
+
+```powershell
+node notifyctl.js service status --instance TEST --json
+node notifyctl.js service restart --instance TEST --yes --json
+node notifyctl.js service readiness --instance TEST --json
+```
+
+For authorized production restart, from PROD instead:
+
+```powershell
+node notifyctl.js service status --instance PROD --json
+node notifyctl.js service restart --instance PROD --yes --json
+node notifyctl.js service readiness --instance PROD --json
+```
+
+`service health` is also supported. The restart loads installed source, reconciles its own services and restores saved mode/dispatch pause; it preserves existing work. Verify readiness (exit 1 if unready), rather than assuming a successful process launch. If interrupted, read status for the request ID/phase, resolve the reported blocker, and repeat `service restart` with the same `--request-id UUID`. Do not create a second restart or manually remove its fence. A pending TEST reset must complete before restart. The corresponding dashboard buttons use the same implementation. Do not restart PROD during TEST. A restart is not a reset and does not authorize new dispatch.
+
+## Reset TEST and create tickets
+These maintenance commands work without the dashboard, Supervisor or Observer running. Use the existing sandbox credential wrapper, only in the dedicated TEST installation:
+
+```powershell
+node notify-test-environment.js status
+node notify-test-environment.js reset
+node notify-test-environment.js create 2
+```
+
+- Reset only for an explicitly authorized fresh TEST run or reset request. It cancels outstanding sandbox issues, archives active cards and preserves recoverable evidence and candidate commits before clearing execution state. It affects the whole isolated TEST environment, not just the current wave. Verify scope and reconcile any conflicting run or work that is not authorized for cancellation. Never reset PROD. Preserve run checkpoints independently; do not overwrite an existing managed assignment or turn reset into proof of its completion.
+- Wait for the reset receipt `ready`. It leaves Supervisor mode OFF; restart, if needed, and recheck pairing and readiness before deliberately preparing the next run. Evidence is retained under `test-environment-history/reset-<request-id>/` and `refs/notifier-test-reset/<request-id>/<commit-sha>`; never delete these as ordinary cleanup.
+- Create accepts 1–20 (default 1), produces distinct smoke-test issues and verifies their board cards. It does not start a run or add automatic-discovery labels. For authorized automatic-pickup tickets on the current Codex TEST route, apply `agent:codex` and `notifier:ready` immediately after creation or selection, then verify both via direct GitHub issue readback. Follow TEST-MODE.md for existing tickets and final readiness. Do not report ready until verified. Use only the count selected by the owner and permitted by the applicable run plan. For a strict managed wave, the existing validator's allowed sizes and slot/assignment contract still apply; maintenance-only ticket creation is not a strict managed wave. Verify returned exact IDs, task requirements and slot mapping; use the native batch tool only if it satisfies the selected assignment/intake contract. Otherwise retain the existing supported scoped intake path. Never create via both paths for the same slot.
+- Save the request ID and intended count before calling. On lost output, read status, reconcile the original batch, then retry `node notify-test-environment.js reset <request-id>` or `node notify-test-environment.js create <original-count> <request-id>` with the same ID. Use a fresh UUID only for a deliberately new reset or batch. Do not recreate an uncertain ticket. Select only verified run-owned IDs and configure the existing discovery/queue path before start; verify the exact open issue, both required labels for the Codex TEST route, board card and queue membership. Preparation-only requests keep dispatch paused, with no assignment or Send; verify the exact card is DEV at developer pickup.
+
+## Run settings and diagnostics
+Owner operations below require the matching settings service running. These examples target TEST; use PROD only for explicitly authorized production operations and from its installed directory. Inspect settings first, then change only requested values. The following are examples, not automatic startup steps:
+
+```powershell
+node notifyctl.js supervisor qa-gate status --instance TEST --json
+node notifyctl.js supervisor qa-gate off --instance TEST --yes --json
+node notifyctl.js supervisor parallel-runs status --instance TEST --json
+node notifyctl.js supervisor parallel-runs off --instance TEST --yes --json
+node notifyctl.js reviewer mode status --instance TEST --json
+node notifyctl.js reviewer mode off --instance TEST --yes --json
+node notifyctl.js workers status --instance TEST --json
+node notifyctl.js workers pause --instance TEST --yes --json
+node notifyctl.js workers resume --instance TEST --yes --json
+```
+
+QA/parallel also accept `on`; reviewer modes include `automatic` and `at_end`. QA OFF permits verified passing Developer evidence on the exact candidate; missing evidence may still require verification, and failing tests or security controls must not be bypassed. Parallel OFF drains prior claimed work. Worker pause/resume is distinct from Supervisor dispatch pause/resume. Do not impose mandatory independent reviewers or Windows acceptance beyond the actual authorized requirements. Keep the existing verified DEV → TEST → PROD → CLOSED board lifecycle. Work tickets already in TEST before new DEV work when operating an authorized project queue.
+
+On an authorized browser-enabled TEST start or resume, the Supervisor asks the isolated Observer to restore its saved Developer availability after Stop All. It holds restoration if there is unresolved browser work, a changed role, an incomplete stop snapshot, an independent team pause, or saved unrelated automation. A service-only restart preserves the pause. Verify actual Developer availability before relying on dispatch.
+
+Download the same redacted dashboard ZIP to a new file in the protected run-evidence child of the fixed temporary workspace, using its actual path:
+
+```powershell
+node notifyctl.js supervisor diagnostics --instance TEST --out run.zip --json
+```
+
+Run the example from the verified installation and replace `run.zip` with an absolute path to that evidence child (do not store new scratch in the installation). The ZIP includes run summary, timeline, Supervisor and browser events. Use it and the existing activity logs to identify the last confirmed stage, elapsed time and real blocker. Do not request repeated exports when one sufficient snapshot exists.
+
+If the process paused after an authenticated Developer acknowledgement and before the first work prompt, let the Supervisor resume the exact saved assignment on an authorized resume. Verify its existing dispatch, Developer, conversation and checkpoint. Keep uncertain Sends held and recover the original reply when there is a confirmed Send.
+
+For a single held TEST assignment with a proven-unsent attempt, pause dispatch through the existing supported Supervisor control, verify the exact ticket/dispatch and use:
+
+```powershell
+node notifyctl.js supervisor reset-retry GH-12 GH-12:implement:2:1 --instance TEST --yes --json
+```
+
+Replace sample identifiers with the real ones. This is not a full reset; it queues native reconciliation. Confirm the outcome before resuming. Confirmed Send requires original reply recovery, not blind resend. Keep uncertain effects held. In strict mode also update the retained strict records from real evidence, with existing distinct-receipt and pin rules.
+
+## Other dashboard operations
+Use the installed NOTIFYCTL.md dashboard-to-CLI map for team/worker, GitHub repo/branch/board and authorized grants, Reviewer, Slack/Telegram, provider/adapter, workspace, conversation, settings/approval, Observer, screenshots, evidence, Mission Control and Test Center operations. Do not load the whole map unless needed. Owner commands use `--instance TEST|PROD --json`, `--data-file` for JSON inputs, `--yes` for mutations and, except documented repeatable toggles/exact recovery, a unique `--request-id UUID`. Preserve same UUID on retry; a held uncertain result requires reconciliation. Use private input/output files under the verified protected workspace, never print tokens or keys. Existing consent, pairing and authorization still apply. Do not make unrelated config changes while carrying out an operational request.
+
+References at a5b169565e29899584054737272073d71c0d538d:
+- https://github.com/vaymini-team/VayMini-Agent-Notifier/blob/a5b169565e29899584054737272073d71c0d538d/README.md#headless-setup-and-run-control
+- https://github.com/vaymini-team/VayMini-Agent-Notifier/blob/a5b169565e29899584054737272073d71c0d538d/NOTIFYCTL.md#dashboard-and-headless-operations
+- https://github.com/vaymini-team/VayMini-Agent-Notifier/blob/a5b169565e29899584054737272073d71c0d538d/docs/test-environment.md
+
+These commands were checked against repository source/documentation. The skill is guidance, not a new service adapter. No live Windows or service verification is claimed.
