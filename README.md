@@ -4,7 +4,7 @@ This repository contains versioned skill releases for the public GitHub reposito
 
 | Skill | Approved release |
 | --- | --- |
-| Agent Notifier Run | [1.8.8](skills/agent-notifier-run/releases/1.8.8/SKILL.md) |
+| Agent Notifier Run | [1.8.9](skills/agent-notifier-run/releases/1.8.9/SKILL.md) |
 | End-to-End Implementation | [30.4.2](skills/end-to-end-implementation/releases/30.4.2/SKILL.md) |
 | Ticket Creation | [1.3.3](skills/ticket-creation/releases/1.3.3/SKILL.md) |
 
