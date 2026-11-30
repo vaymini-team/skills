@@ -1,5 +1,5 @@
-﻿
-param([ValidateSet('Verify','SyncLocal','Resolve')][string]$Action='Verify',[string]$Commit,[string]$Skill,[string]$Version,[string]$Cache)
+
+param([ValidateSet('Verify','SyncLocal','Resolve')][string]$Action='Verify',[string]$Commit,[string]$Skill,[string]$Version,[string]$Cache,[string]$RunSkillRoot)
 $ErrorActionPreference='Stop'
 $root=(Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 $repo='vaymini-team/skills'
@@ -17,7 +17,7 @@ if($Action -eq 'Resolve'){
  $index=Get-Content -LiteralPath "$root/RELEASES.json" -Raw|ConvertFrom-Json
  $manifest=[IO.File]::ReadAllText("$root/SHA256SUMS")
 }
-if($index.repository -ne $repo -or $index.visibility -ne 'private'){throw 'Unexpected release index scope.'}
+if($index.repository -ne $repo -or ($index.visibility -ne 'public' -and ($Action -ne 'Resolve' -or $index.visibility -ne 'private'))){throw 'Unexpected release index scope.'}
 $checksums=@{}
 foreach($line in $manifest -split '\r?\n'){
  if(!$line){continue}
@@ -61,6 +61,26 @@ if($Action -eq 'SyncLocal'){
    [IO.File]::Move($temp,$destination)
   }finally{if(Test-Path -LiteralPath $temp){Remove-Item -LiteralPath $temp}}
  }
+ if($RunSkillRoot){
+  if($Commit -notmatch '^[0-9a-f]{40}$'){throw 'Supply the verified publication commit.'}
+  $run=(Resolve-Path -LiteralPath $RunSkillRoot).Path
+  $release=@($releases|Where-Object skill_id -eq 'end-to-end-implementation'|Sort-Object {[version]$_.version} -Descending)[0]
+  $manifest=$checksums[('skills/{0}/releases/{1}/MANIFEST.json' -f $release.skill_id,$release.version)]
+  if(!$manifest){throw 'The approved Developer manifest is not checksummed.'}
+  $dir=Join-Path (Split-Path -Parent $run) '.agent-notifier-skill-cache'
+  if(!(Test-Path -LiteralPath $dir)){New-Item -ItemType Directory -Path $dir|Out-Null}
+  if((Get-Item -LiteralPath $dir).Attributes -band [IO.FileAttributes]::ReparsePoint){throw 'Redirected Developer cache.'}
+  $target=Join-Path $dir 'approved-developer-skill.json'
+  if((Test-Path -LiteralPath $target) -and ((Get-Item -LiteralPath $target).Attributes -band [IO.FileAttributes]::ReparsePoint)){throw 'Redirected Developer pin.'}
+  $pin=[ordered]@{repository=$repo;skill_id=$release.skill_id;version=$release.version;manifest_sha256=$manifest;github_commit=$Commit}
+  $temporary=Join-Path $dir ('.pin-'+[guid]::NewGuid())
+  try{
+   [IO.File]::WriteAllText($temporary,($pin|ConvertTo-Json -Compress),[Text.UTF8Encoding]::new($false))
+   if(Test-Path -LiteralPath $target){
+    $backup=$temporary+'.old'
+    try{[IO.File]::Replace($temporary,$target,$backup)}finally{if(Test-Path -LiteralPath $backup){Remove-Item -LiteralPath $backup}}
+   }else{[IO.File]::Move($temporary,$target)}
+  }finally{if(Test-Path -LiteralPath $temporary){Remove-Item -LiteralPath $temporary}}
+ }
 }
 [pscustomobject]@{files=$checksums.Count;packages=$releases.Count;verified=$true;action=$Action}
-

@@ -1,4 +1,5 @@
 0092975a2adb6ddeb9952e91e4bf18d5cca8e1d76fc525075e18c9bc55e696f3  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.0/end-to-end-implementation/assignment.example.json
+00a235827d42c5e42490ea1ceb1757fed960734a6dcdc6cde886c24ed3d72b8f  docs/pinned-retrieval.md
 028b0689178502a123ec3acabdbc7de387e9c693938d27749f8e7f17d0268fe2  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.2/end-to-end-implementation/GLOBAL-DEVELOPMENT-POLICY.md
 028b0689178502a123ec3acabdbc7de387e9c693938d27749f8e7f17d0268fe2  skills/end-to-end-implementation/releases/30.4.2/GLOBAL-DEVELOPMENT-POLICY.md
 028e05a6e9a7835fad0a4b04a2cadba3acaf44eca86339fcc93252b18709a8f9  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.0/end-to-end-implementation/controller/stabilization.py
@@ -6,7 +7,6 @@
 028e05a6e9a7835fad0a4b04a2cadba3acaf44eca86339fcc93252b18709a8f9  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.2/end-to-end-implementation/controller/stabilization.py
 028e05a6e9a7835fad0a4b04a2cadba3acaf44eca86339fcc93252b18709a8f9  skills/end-to-end-implementation/releases/30.4.2/controller/stabilization.py
 04ecacf35324e3d9051c3a2a06c66dfbf6f8f678ea4e66b9791abe0f1f396df8  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.0/end-to-end-implementation/GLOBAL-DEVELOPMENT-POLICY.md
-053496dae71e2cb7343a7ab97e331727763a689eeaa58436b3ae8dff89793e8e  README.md
 05c57801ed57d81769eecb6554cc5c328e54b38848b1b62b99bf4c91be8fdd49  packages/history/end-to-end-implementation-v30.4.1-05c57801ed57.zip
 06dcaa3b6e71240770a88e565ee56a8f5559b6112dd658832e497e13ec6585b3  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.0/end-to-end-implementation/tests/test_ticket_closure_v8.py
 06dcaa3b6e71240770a88e565ee56a8f5559b6112dd658832e497e13ec6585b3  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.1/end-to-end-implementation/tests/test_ticket_closure_v8.py
@@ -18,9 +18,6 @@
 0808263790f8232e83b53188929ac4424e5bb7625af348ed666c1ae6838b9879  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.2/end-to-end-implementation/tests/test_workspace_queue_v32.py
 0808263790f8232e83b53188929ac4424e5bb7625af348ed666c1ae6838b9879  skills/end-to-end-implementation/releases/30.4.2/tests/test_workspace_queue_v32.py
 08425d935fab9dd5f4d8a74b765ed67132775580afa974dcce4f49e92ff3493b  skills/agent-notifier-run/releases/1.8.7/resource-ledger.example.json
-08e2fe885c1029b460cd73ff493c0302b6f49ff1753c96847fcdc073b94be8c1  skills/agent-notifier-run/MAINTAIN.md
-08e2fe885c1029b460cd73ff493c0302b6f49ff1753c96847fcdc073b94be8c1  skills/end-to-end-implementation/MAINTAIN.md
-08e2fe885c1029b460cd73ff493c0302b6f49ff1753c96847fcdc073b94be8c1  skills/ticket-creation/MAINTAIN.md
 08fd02d7e07ce4d7a52525b91929783eed334d58d58963fc73c5759b7edf033b  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.0/end-to-end-implementation/result.example.json
 08fd02d7e07ce4d7a52525b91929783eed334d58d58963fc73c5759b7edf033b  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.1/end-to-end-implementation/result.example.json
 08fd02d7e07ce4d7a52525b91929783eed334d58d58963fc73c5759b7edf033b  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.2/end-to-end-implementation/result.example.json
@@ -74,7 +71,6 @@
 20027ac58b5bd5f8b89d19ef345ea6a56ce7240c664fd715a97677a99a61a1df  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.2/end-to-end-implementation/references/controller-integration.md
 20027ac58b5bd5f8b89d19ef345ea6a56ce7240c664fd715a97677a99a61a1df  skills/end-to-end-implementation/releases/30.4.2/references/controller-integration.md
 20248c593561fda60ffc0eca77f8c88863be4dfc58d611c74165204b3cb6f4c4  skills/agent-notifier-run/releases/1.8.7/DISTRIBUTION-MANIFEST.json
-222616f33b686734553b852a76ce1233601b1054d9e57a4e27c5bafe3ae78240  docs/release-workflow.md
 22787a5d872a1d28ceba5f55d0963d915ad1535469b35b4f2140e08517da6bd6  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.0/end-to-end-implementation/TASK-STATE.md
 22787a5d872a1d28ceba5f55d0963d915ad1535469b35b4f2140e08517da6bd6  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.1/end-to-end-implementation/TASK-STATE.md
 22787a5d872a1d28ceba5f55d0963d915ad1535469b35b4f2140e08517da6bd6  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.2/end-to-end-implementation/TASK-STATE.md
@@ -124,6 +120,9 @@
 2f1643958ebc582549bc88f91fe64a64e13ca33ec0c7ca9ca647e346e09aecda  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.2/end-to-end-implementation/controller/branch_policy.py
 2f1643958ebc582549bc88f91fe64a64e13ca33ec0c7ca9ca647e346e09aecda  skills/end-to-end-implementation/releases/30.4.2/controller/branch_policy.py
 31f04d4cef791b91bc44218f892b21a7e6efc14d47fcf427fc4a1dcce0320a1f  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.1/end-to-end-implementation/tests/test_delivery_v21.py
+33b7e52d9116caf5c38477fdcbcfc17290bbd036f20189d69b824b1613c7e909  skills/agent-notifier-run/MAINTAIN.md
+33b7e52d9116caf5c38477fdcbcfc17290bbd036f20189d69b824b1613c7e909  skills/end-to-end-implementation/MAINTAIN.md
+33b7e52d9116caf5c38477fdcbcfc17290bbd036f20189d69b824b1613c7e909  skills/ticket-creation/MAINTAIN.md
 342917df1d57355a87ac9fca451c6615bfbb4d0e19a670a59e9aba892900389b  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.0/end-to-end-implementation/SKILL.md
 34815452e438a0d75fb82078a81cbe866bd1b9b054e15c12f7a88a0ee91a185e  skills/agent-notifier-run/releases/1.8.7/test_board.py
 36d630bf35565b10ce833eb65b9d69b9fc4ea9b827ee03aed1b6c1cc446d1b39  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.0/end-to-end-implementation/controller/compact_output.py
@@ -135,6 +134,7 @@
 372a647e7179487b6ddabc3613c6730a5e0c82ff5884d1e27d566bc662132a4e  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.1/end-to-end-implementation/controller/execution.py
 372a647e7179487b6ddabc3613c6730a5e0c82ff5884d1e27d566bc662132a4e  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.2/end-to-end-implementation/controller/execution.py
 372a647e7179487b6ddabc3613c6730a5e0c82ff5884d1e27d566bc662132a4e  skills/end-to-end-implementation/releases/30.4.2/controller/execution.py
+37b99b657f051d1efcdcd4c8fdeff4fe27bbf3c0c767e3267aa6734fbe5f879b  docs/release-workflow.md
 38147fd7c31625d825fb6739f4263d620ed4e425c542a62cdf5113654056b7f0  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.0/end-to-end-implementation/references/execution-state-machine.md
 38147fd7c31625d825fb6739f4263d620ed4e425c542a62cdf5113654056b7f0  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.1/end-to-end-implementation/references/execution-state-machine.md
 38147fd7c31625d825fb6739f4263d620ed4e425c542a62cdf5113654056b7f0  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.2/end-to-end-implementation/references/execution-state-machine.md
@@ -239,7 +239,6 @@
 6a975a4b1b2ab3129429d4e71f07cb12439f3992dfbee83d4f0508b49955c75f  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.2/end-to-end-implementation/references/practical-execution.md
 6a975a4b1b2ab3129429d4e71f07cb12439f3992dfbee83d4f0508b49955c75f  skills/end-to-end-implementation/releases/30.4.2/references/practical-execution.md
 6b2c7e7a99b714331f51b6846e9c06674522b35c86cf82fa4f51fd1dfd19a954  packages/history/end-to-end-implementation-v24-6b2c7e7a99b7.zip
-6cb92fe66e5f16309561b4256dddec7ddb589e7f24ade64fc0d79c1b2c3f2bb0  AGENTS.md
 6e7ba72786412283ed5579dab93ac421e9b07d7b29eb1c33fe5ad2e4c89d39e6  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.0/end-to-end-implementation/references/continuous-delivery.md
 6e7ba72786412283ed5579dab93ac421e9b07d7b29eb1c33fe5ad2e4c89d39e6  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.1/end-to-end-implementation/references/continuous-delivery.md
 6e7ba72786412283ed5579dab93ac421e9b07d7b29eb1c33fe5ad2e4c89d39e6  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.2/end-to-end-implementation/references/continuous-delivery.md
@@ -255,6 +254,7 @@
 77758482984412d44278729f0789edb7bb5ebb4b740834126892dc032d97cd3d  skills/agent-notifier-run/releases/1.8.7/developer_adapter.py
 787b5176b7e73be350ec551cead4199393238ebae59d9ab8c454ee184c77f9e7  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.2/end-to-end-implementation/tests/test_practical_v30.py
 787b5176b7e73be350ec551cead4199393238ebae59d9ab8c454ee184c77f9e7  skills/end-to-end-implementation/releases/30.4.2/tests/test_practical_v30.py
+791ecac34c488f37b372498ee9e9ecc40dc3475ad9237508768182084ec6316a  AGENTS.md
 79f00b26a979d3cbde526e97e5b0c4abfbbcdab77d1d405ddf6362336a4849a7  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.0/end-to-end-implementation/controller/review_policy.py
 79f00b26a979d3cbde526e97e5b0c4abfbbcdab77d1d405ddf6362336a4849a7  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.1/end-to-end-implementation/controller/review_policy.py
 79f00b26a979d3cbde526e97e5b0c4abfbbcdab77d1d405ddf6362336a4849a7  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.2/end-to-end-implementation/controller/review_policy.py
@@ -268,8 +268,9 @@
 7c5ddc6d0b5d2e731b95a580ab86d571281e6b81cb1b018e0da008ed45007c64  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.2/end-to-end-implementation/tests/test_service_access_v16.py
 7c5ddc6d0b5d2e731b95a580ab86d571281e6b81cb1b018e0da008ed45007c64  skills/end-to-end-implementation/releases/30.4.2/tests/test_service_access_v16.py
 7c90eae57179a99a8dbfff22fc699d4e91730ab29da40ca2fa6eea18920d0e49  packages/history/agent-notifier-run-skill-v1.8.6-7c90eae57179.zip
+7d21cf12d959845bc6e527259a87346b45fdb555426c1f93b54a92a79e1a1523  tools/skills-release.ps1
+7d4bdcca69f5b8c318bff7d91e1bbdfed765dcfdcaeda223fe5b54ad7868186e  tools/publish-skills.ps1
 7f879d8b4571a0e4d0311648d58841a173ab4c0ad02c70efe5750816837e37ac  skills/agent-notifier-run/releases/1.8.7/CLEANUP.md
-82372dae084aa979d139c06ad727a7bd7554b1c917b6c55a41fb4c8a3a78419b  RELEASES.json
 828a988790746f5222ae3987b21ec6feaf8ee0b459e27eb28b73a7d78c8b0cbc  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.1/end-to-end-implementation/assignment.example.json
 837b9551c3e81a61134441fac033c3eb687e9f780b3582fbce404271a326a9d8  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.0/end-to-end-implementation/tests/test_governance.py
 837b9551c3e81a61134441fac033c3eb687e9f780b3582fbce404271a326a9d8  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.1/end-to-end-implementation/tests/test_governance.py
@@ -282,6 +283,7 @@
 86f63be1c04cd10184d81bcc1e288e43e1e8dcab14a962907e676425bdc1dfee  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.0/end-to-end-implementation/TEST-RESULTS.md
 870a9250526f79e5a7b794d3743bd48fc02b8e2ec5ad12f5b8cc977f94867d0c  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.1/end-to-end-implementation/verify-installation.ps1
 87f5195fe4dc81bb5645f98382712cffbb71656faf3086df33534a5597590518  skills/agent-notifier-run/releases/1.8.7/run-plan.example.json
+881563cdc4e0594b6d0d065d0f13b0bd92d88e25ec07464e0ec0230e641d58c9  README.md
 889ffdfc6cfcbe08c9efe112a4e2df90772c09a59e51a7db7901b432653f5d20  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.0/end-to-end-implementation/tests/test_delivery_v18.py
 889ffdfc6cfcbe08c9efe112a4e2df90772c09a59e51a7db7901b432653f5d20  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.1/end-to-end-implementation/tests/test_delivery_v18.py
 889ffdfc6cfcbe08c9efe112a4e2df90772c09a59e51a7db7901b432653f5d20  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.2/end-to-end-implementation/tests/test_delivery_v18.py
@@ -333,7 +335,6 @@
 9b0497a3228e4cd0d177eae648ec3c84e9fae4c7a47367324e0c3591896c785b  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.1/end-to-end-implementation/controller/continuous_run.py
 9b0497a3228e4cd0d177eae648ec3c84e9fae4c7a47367324e0c3591896c785b  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.2/end-to-end-implementation/controller/continuous_run.py
 9b0497a3228e4cd0d177eae648ec3c84e9fae4c7a47367324e0c3591896c785b  skills/end-to-end-implementation/releases/30.4.2/controller/continuous_run.py
-9b4aad0f4978e2e6c69707d24738c87451bd297e5aa54b644f6478bd77c00e0e  tools/publish-skills.ps1
 9bc0de8bcbf6bd32b9523e79f9e94c82fa00b855a8378f42c895d5bc0a9f569f  skills/agent-notifier-run/releases/1.8.7/cleanup-record.example.json
 9be5566a434fd73ebb1883e4dc810b00dad008fb52926040f08ba2deddcd480d  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.0/end-to-end-implementation/references/zero-avoidable-blockers.md
 9be5566a434fd73ebb1883e4dc810b00dad008fb52926040f08ba2deddcd480d  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.1/end-to-end-implementation/references/zero-avoidable-blockers.md
@@ -433,7 +434,6 @@ c0170a8ce5d2efef5ba1f2b2d3a1eaae3c7fd0a0d1d2b3bf8ce5f0499235d048  skills/agent-n
 c0170a8ce5d2efef5ba1f2b2d3a1eaae3c7fd0a0d1d2b3bf8ce5f0499235d048  skills/end-to-end-implementation/releases/30.4.2/tests/test_standing_authority_v9.py
 c2291e426d74720794714e4ed210e7a8f524faac23431417194321b07b5271c2  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.2/end-to-end-implementation/references/delivery-first-v21.md
 c2291e426d74720794714e4ed210e7a8f524faac23431417194321b07b5271c2  skills/end-to-end-implementation/releases/30.4.2/references/delivery-first-v21.md
-c23b43978296561a90b25aa612da3f3d21975c375891fbf25cbc7e7e255fb932  docs/pinned-retrieval.md
 c2a379b176adbe82c3d41562495bac52daf47d3fe3d4876131cfaa5d7d7e08bb  packages/ticket-creation-skill-v1.3.3.zip
 c2a66df527c1035427d4e780cf3ed8540832d20ae2cce487e5c036a9a93bf3a5  skills/agent-notifier-run/releases/1.8.7/test_browser_policy.py
 c2dc4ebc2c57e258384afe1dae97bef8c68f0169e6e5729262668721821ff76c  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.2/end-to-end-implementation/TEST-RESULTS.md
@@ -480,7 +480,6 @@ d7b6a94e08adb368f7d1ca99114e99814c5e4f1a81a3eab285dcbbd867c6fd18  skills/agent-n
 d7b6a94e08adb368f7d1ca99114e99814c5e4f1a81a3eab285dcbbd867c6fd18  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.1/end-to-end-implementation/tests/test_git_integration_v26.py
 d7b6a94e08adb368f7d1ca99114e99814c5e4f1a81a3eab285dcbbd867c6fd18  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.2/end-to-end-implementation/tests/test_git_integration_v26.py
 d7b6a94e08adb368f7d1ca99114e99814c5e4f1a81a3eab285dcbbd867c6fd18  skills/end-to-end-implementation/releases/30.4.2/tests/test_git_integration_v26.py
-d8671cb848efcef5176a0f4f0441d3d44aa000155d99b1982de493a22a347ef5  tools/skills-release.ps1
 d9ee47934db262ba273e6697738b378737a2610bf28c6fdca71cb1b5491af84c  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.0/end-to-end-implementation/templates/repository-audit.md
 d9ee47934db262ba273e6697738b378737a2610bf28c6fdca71cb1b5491af84c  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.1/end-to-end-implementation/templates/repository-audit.md
 d9ee47934db262ba273e6697738b378737a2610bf28c6fdca71cb1b5491af84c  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.2/end-to-end-implementation/templates/repository-audit.md
@@ -506,6 +505,7 @@ e1b06f7569cc94446f760fbf642b633a35b8172562f1fada1bb71afddec9072e  skills/agent-n
 e1b06f7569cc94446f760fbf642b633a35b8172562f1fada1bb71afddec9072e  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.1/end-to-end-implementation/tests/test_execution_v24.py
 e1b06f7569cc94446f760fbf642b633a35b8172562f1fada1bb71afddec9072e  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.2/end-to-end-implementation/tests/test_execution_v24.py
 e1b06f7569cc94446f760fbf642b633a35b8172562f1fada1bb71afddec9072e  skills/end-to-end-implementation/releases/30.4.2/tests/test_execution_v24.py
+e3e2dcec2aaef3331d5d0e137b94b587cd4f70b71148aeebc483a5a3043dd2c1  RELEASES.json
 e4b3be612f4525fc979f751e417674860a80e6ac0d3c0e8467e0c449c27cb261  skills/agent-notifier-run/releases/1.8.7/run_state.py
 e69b9d6576e7a14b7368201817997e8506f15f1eff83f4ebdf991a2dc0226e47  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.0/end-to-end-implementation/templates/resume-fast.md
 e69b9d6576e7a14b7368201817997e8506f15f1eff83f4ebdf991a2dc0226e47  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.1/end-to-end-implementation/templates/resume-fast.md

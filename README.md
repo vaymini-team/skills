@@ -1,6 +1,6 @@
 # VayMini skills
 
-This repository stages versioned skill releases for the private GitHub repository [vaymini-team/skills](https://github.com/vaymini-team/skills). Use [RELEASES.json](RELEASES.json) to find the approved version, installable ZIP, and package SHA-256 for each skill.
+This repository contains versioned skill releases for the public GitHub repository [vaymini-team/skills](https://github.com/vaymini-team/skills). Use [RELEASES.json](RELEASES.json) to find the approved version, installable ZIP, and package SHA-256 for each skill.
 
 | Skill | Approved release |
 | --- | --- |
@@ -14,4 +14,4 @@ Expanded releases live under `skills/<skill-id>/releases/<version>/`. Installabl
 - [Pinning and retrieving skills](docs/pinned-retrieval.md)
 - [Repository policy](AGENTS.md)
 
-**Publication status:** The four branch refs are staged locally. GitHub repository creation, remote publication, and `master` protection are pending. The commit-pinned resolver and package cache tools are available in this checkout. Agent Notifier's runtime integration remains pending.
+The approved releases are published on the four standard branches. The release workflow synchronizes fallback packages and the approved Developer reference after promotion. Publish only reviewed public skill content.

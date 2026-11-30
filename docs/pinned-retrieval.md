@@ -10,4 +10,4 @@ From the repository root, use GitHub CLI credentials to read the release index a
 
 The resolver returns the commit-pinned entrypoint and package links and the indexed SHA-256. Verify the downloaded ZIP against that digest before use. If GitHub is unavailable, use the matching ZIP from the synchronized local cache and verify the same digest. A different version requires its own approval, and an active assignment keeps its original pin.
 
-Agent Notifier's intended delivery order is a verified existing session, approved private GitHub link, matching local package, then the existing verified inline path. The repository tools support link resolution and cache synchronization. The installed Agent Notifier runtime still needs to call them automatically.
+Agent Notifier's intended delivery order is a verified existing session, approved public GitHub link, matching local package, then the existing verified inline path. The browser receives the public link with the first ticket instruction and returns the digest in its authenticated reply. If the browser cannot read the link, Agent Notifier uses a verified local attachment where supported, then the inline fallback.

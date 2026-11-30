@@ -1,6 +1,6 @@
-﻿{
+{
     "repository":  "vaymini-team/skills",
-    "visibility":  "private",
+    "visibility":  "public",
     "releases":  [
                      {
                          "skill_id":  "agent-notifier-run",
