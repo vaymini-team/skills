@@ -150,6 +150,7 @@
 147c008a5bebe0d2087511cd3aca4639f126dd4822f4c12da3d9c8932625b35f  skills/agent-notifier-run/releases/1.8.9/modules/developer/releases/30.4.0/end-to-end-implementation/references/workspace-cleanup.md
 147c008a5bebe0d2087511cd3aca4639f126dd4822f4c12da3d9c8932625b35f  skills/agent-notifier-run/releases/1.9.0/modules/developer/releases/30.4.0/end-to-end-implementation/references/workspace-cleanup.md
 147c008a5bebe0d2087511cd3aca4639f126dd4822f4c12da3d9c8932625b35f  skills/agent-notifier-run/releases/1.9.1/modules/developer/releases/30.4.0/end-to-end-implementation/references/workspace-cleanup.md
+14bf23548a99c1d5431befd9e69afe9d1eddc90f1e49e0fc74b03d0da22930b2  packages/independent-code-review-v1.0.1.zip
 14c489d6aa270e35a7f075a3a80e555b19f9acaea5df713de6cdb387a2d7d7e3  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.0/end-to-end-implementation/references/provider-adapters.md
 14c489d6aa270e35a7f075a3a80e555b19f9acaea5df713de6cdb387a2d7d7e3  skills/agent-notifier-run/releases/1.8.8/modules/developer/releases/30.4.0/end-to-end-implementation/references/provider-adapters.md
 14c489d6aa270e35a7f075a3a80e555b19f9acaea5df713de6cdb387a2d7d7e3  skills/agent-notifier-run/releases/1.8.9/modules/developer/releases/30.4.0/end-to-end-implementation/references/provider-adapters.md
@@ -1143,6 +1144,7 @@
 8a2579b66c206a9b5e59210fc1512458e7cee4ab83785a7e9e84edb312453251  skills/agent-notifier-run/releases/1.9.1/modules/developer/releases/30.4.2/end-to-end-implementation/schemas/global-policy.schema.json
 8a2579b66c206a9b5e59210fc1512458e7cee4ab83785a7e9e84edb312453251  skills/end-to-end-implementation/releases/30.4.2/schemas/global-policy.schema.json
 8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992  .gitattributes
+8c4ad7333459fb0534846798e15a036c9986f27363a865971cc5d1f12aad6cca  skills/independent-code-review/releases/1.0.1/MANIFEST.json
 8d960952098b3a434a5dc06cb82e024b2c5f058e453e64e0ce5abded71eef505  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.0/end-to-end-implementation/BROWSER-PROMPT.md
 8d960952098b3a434a5dc06cb82e024b2c5f058e453e64e0ce5abded71eef505  skills/agent-notifier-run/releases/1.8.8/modules/developer/releases/30.4.0/end-to-end-implementation/BROWSER-PROMPT.md
 8d960952098b3a434a5dc06cb82e024b2c5f058e453e64e0ce5abded71eef505  skills/agent-notifier-run/releases/1.8.9/modules/developer/releases/30.4.0/end-to-end-implementation/BROWSER-PROMPT.md
@@ -1393,6 +1395,7 @@ a676620954b7f2a1629f47bf2545da4a5ecf01e55a548a9aaf9c2bba5cee562f  skills/agent-n
 a676620954b7f2a1629f47bf2545da4a5ecf01e55a548a9aaf9c2bba5cee562f  skills/agent-notifier-run/releases/1.9.0/modules/developer/releases/30.4.2/end-to-end-implementation/verify-installation.ps1
 a676620954b7f2a1629f47bf2545da4a5ecf01e55a548a9aaf9c2bba5cee562f  skills/agent-notifier-run/releases/1.9.1/modules/developer/releases/30.4.2/end-to-end-implementation/verify-installation.ps1
 a676620954b7f2a1629f47bf2545da4a5ecf01e55a548a9aaf9c2bba5cee562f  skills/end-to-end-implementation/releases/30.4.2/verify-installation.ps1
+a67d722174b1aae4cc590fac3d480795927b3757e68729e69ab20d56494a5895  skills/independent-code-review/releases/1.0.1/SKILL.md
 a775f04121eb669cc9b13302f0ccadb4a0e38cb1d139a8919b81a71d00ac4cf4  skills/agent-notifier-run/releases/1.8.7/modules/developer/releases/30.4.0/end-to-end-implementation/references/continuity-checkpoint.md
 a775f04121eb669cc9b13302f0ccadb4a0e38cb1d139a8919b81a71d00ac4cf4  skills/agent-notifier-run/releases/1.8.8/modules/developer/releases/30.4.0/end-to-end-implementation/references/continuity-checkpoint.md
 a775f04121eb669cc9b13302f0ccadb4a0e38cb1d139a8919b81a71d00ac4cf4  skills/agent-notifier-run/releases/1.8.9/modules/developer/releases/30.4.0/end-to-end-implementation/references/continuity-checkpoint.md
