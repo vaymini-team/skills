@@ -1,0 +1,14 @@
+{
+  "skill_id": "end-to-end-implementation",
+  "version": "30.4.2",
+  "contracts": [
+    "1.0.0"
+  ],
+  "capabilities": [
+    "inherited-startup",
+    "scoped-assignment",
+    "workspace-cleanup",
+    "result-receipt",
+    "supervisor-finalization"
+  ]
+}
