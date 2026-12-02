@@ -73,6 +73,14 @@
       "entrypoint": "skills/independent-code-review/releases/1.0.1/SKILL.md",
       "package_path": "packages/independent-code-review-v1.0.1.zip",
       "package_sha256": "14bf23548a99c1d5431befd9e69afe9d1eddc90f1e49e0fc74b03d0da22930b2"
+    },
+    {
+      "skill_id": "agent-notifier-run",
+      "version": "1.9.4",
+      "source_path": "skills/agent-notifier-run/releases/1.9.4/",
+      "entrypoint": "skills/agent-notifier-run/releases/1.9.4/SKILL.md",
+      "package_path": "packages/agent-notifier-run-skill-v1.9.4.zip",
+      "package_sha256": "7b56ff6b89730b015c36fabaad03aa4490a6cffb7d282d72d4ee24a5a8a7b98c"
     }
   ]
 }

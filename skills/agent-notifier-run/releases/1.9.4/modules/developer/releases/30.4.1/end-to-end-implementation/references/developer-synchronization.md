@@ -1,0 +1,5 @@
+# Developer synchronization
+
+One integration owner serializes approved shared DEV publications. Before start, publish, resume or after another relevant integration, inspect branch, HEAD, upstream, dirty files and remote revisions. Preserve work before synchronization; fetch/read first, reconcile safely, no destructive resets, no unapproved extra branches. Use separate local workspaces when supported; same shared DEV target, or explicitly approved temporary branch only. Avoid overlapping file ownership; coordinate conflicting work. Verify merged/integrated behavior; communicate new revision to contributors using authorized channels. Each developer acknowledges the latest relevant revision before further publication. If conflicting work cannot safely be reconciled, hold that operation and do other authorized work. Synchronization does not grant merge or push permission.
+
+Apply the current [safe integration and conflict resolution procedure](merge-safety.md) before any merge, conflict fix or promotion. Use targeted diffs to conserve tokens; never reduce conflict-review coverage to meet a token budget.
