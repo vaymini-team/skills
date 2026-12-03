@@ -7,7 +7,7 @@ This repository contains versioned skill releases for the public GitHub reposito
 | Agent Notifier Run | [1.9.1](skills/agent-notifier-run/releases/1.9.1/SKILL.md) |
 | End-to-End Implementation | [30.4.2](skills/end-to-end-implementation/releases/30.4.2/SKILL.md) |
 | Ticket Creation | [1.3.3](skills/ticket-creation/releases/1.3.3/SKILL.md) |
-| Independent Code Review | [1.0.1](skills/independent-code-review/releases/1.0.1/SKILL.md) |
+| Independent Code Review | [1.1.1](skills/independent-code-review/releases/1.1.1/SKILL.md) |
 
 Expanded releases live under `skills/<skill-id>/releases/<version>/`. Installable archives live under `packages/`. Superseded archives and alternate package builds are retained under `packages/history/`. [SHA256SUMS](SHA256SUMS) records the file digests. The approved standalone End-to-End Implementation ZIP and its separately packed Run Skill copy have distinct archive hashes.
 

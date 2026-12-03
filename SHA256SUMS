@@ -2758,3 +2758,6 @@ cd93a17070b77f542b1bb706b07c5ec47f16c74feb9ddc831f6b8042f417fdd4  skills/agent-n
 94d8a057b4f423107932de7d504003b95b376c0f47c8e81cb068e313bff04015  skills/agent-notifier-run/releases/1.9.4/test_workspace_paths.py
 8ebfbd4c79db64a52ac0989154306914070fc1ce805674ffef03e079c0cb5733  skills/agent-notifier-run/releases/1.9.4/validate_cleanup.py
 f0725cea7be49a3b8546cd70ecb8776ad32a3b70601e6dfd0880575494afc452  skills/agent-notifier-run/releases/1.9.4/validate_run_plan.py
+c7a59186901b8791ab16d296c41925540612b91902c8233a16d898e975f08bd8  packages/independent-code-review-v1.1.1.zip
+630c4083180f4793e4828e64f01dccb72db540987467df825da34748ade89b34  skills/independent-code-review/releases/1.1.1/SKILL.md
+8357244d7c65d357aec60b44a631f3a3974c0da57843d677bc2ae9dd9e680110  skills/independent-code-review/releases/1.1.1/MANIFEST.json
