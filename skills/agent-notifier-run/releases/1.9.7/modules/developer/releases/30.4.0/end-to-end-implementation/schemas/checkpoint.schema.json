@@ -1,0 +1,766 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Continuity checkpoint v5",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 5
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "session_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "owner_generation": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "updated_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "\\S"
+    },
+    "original_request": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "original_task_ref": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "\\S"
+    },
+    "authority_ref": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "\\S"
+    },
+    "permissions": {
+      "type": "object",
+      "properties": {
+        "edit": {
+          "enum": [
+            "YES",
+            "NO",
+            "UNKNOWN"
+          ]
+        },
+        "commit": {
+          "enum": [
+            "YES",
+            "NO",
+            "UNKNOWN"
+          ]
+        },
+        "push": {
+          "enum": [
+            "YES",
+            "NO",
+            "UNKNOWN"
+          ]
+        },
+        "pr": {
+          "enum": [
+            "YES",
+            "NO",
+            "UNKNOWN"
+          ]
+        },
+        "merge": {
+          "enum": [
+            "YES",
+            "NO",
+            "UNKNOWN"
+          ]
+        },
+        "close": {
+          "enum": [
+            "YES",
+            "NO",
+            "UNKNOWN"
+          ]
+        },
+        "deploy": {
+          "enum": [
+            "YES",
+            "NO",
+            "UNKNOWN"
+          ]
+        },
+        "message": {
+          "enum": [
+            "YES",
+            "NO",
+            "UNKNOWN"
+          ]
+        },
+        "checkpoint": {
+          "enum": [
+            "YES",
+            "NO",
+            "UNKNOWN"
+          ]
+        },
+        "replacement_session": {
+          "enum": [
+            "YES",
+            "NO",
+            "UNKNOWN"
+          ]
+        },
+        "billable_work": {
+          "enum": [
+            "YES",
+            "NO",
+            "UNKNOWN"
+          ]
+        }
+      },
+      "required": [
+        "edit",
+        "commit",
+        "push",
+        "pr",
+        "merge",
+        "close",
+        "deploy",
+        "message",
+        "checkpoint",
+        "replacement_session",
+        "billable_work"
+      ],
+      "additionalProperties": false
+    },
+    "scope_constraints": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "uniqueItems": true
+    },
+    "state": {
+      "enum": [
+        "INITIALIZING",
+        "IMPLEMENTING",
+        "VERIFYING",
+        "CHECKPOINTING",
+        "INTEGRATING",
+        "DELIVERING",
+        "RECOVERING",
+        "COMPLETE",
+        "BLOCKED",
+        "WAITING_APPROVAL",
+        "PAUSED",
+        "CANCELLED",
+        "INTERRUPTED"
+      ]
+    },
+    "repository": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "\\S"
+    },
+    "workspace": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "\\S"
+    },
+    "branch": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "\\S"
+    },
+    "base_revision": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "\\S"
+    },
+    "head_revision": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "\\S"
+    },
+    "working_tree": {
+      "enum": [
+        "CLEAN",
+        "DIRTY",
+        "UNKNOWN",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "recoverable_changes_ref": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "\\S"
+    },
+    "remote_delivery_state": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "\\S"
+    },
+    "ledger": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "requirement": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "state": {
+            "enum": [
+              "TODO",
+              "DOING",
+              "VERIFIED",
+              "BLOCKED",
+              "N/A"
+            ]
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "uniqueItems": true
+          },
+          "tested_revision": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "\\S"
+          },
+          "next_action": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "\\S"
+          },
+          "blocker_or_na_reason": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "\\S"
+          }
+        },
+        "required": [
+          "id",
+          "requirement",
+          "state",
+          "evidence_refs",
+          "tested_revision",
+          "next_action",
+          "blocker_or_na_reason"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "state": {
+                  "const": "VERIFIED"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "evidence_refs": {
+                  "minItems": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "state": {
+                  "enum": [
+                    "BLOCKED",
+                    "N/A"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "blocker_or_na_reason": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "minItems": 1
+    },
+    "operations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "intent": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "target": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "preconditions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "uniqueItems": true
+          },
+          "outcome": {
+            "enum": [
+              "UNKNOWN",
+              "CONFIRMED_SUCCESS",
+              "CONFIRMED_FAILURE"
+            ]
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "id",
+          "intent",
+          "target",
+          "preconditions",
+          "outcome",
+          "evidence_refs"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "outcome": {
+                  "enum": [
+                    "CONFIRMED_SUCCESS",
+                    "CONFIRMED_FAILURE"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "evidence_refs": {
+                  "minItems": 1
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "blockers": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "uniqueItems": true
+    },
+    "last_confirmed_action": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "\\S"
+    },
+    "next_action": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "\\S"
+    },
+    "checkpoint_ref": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "\\S"
+    },
+    "reason": {
+      "enum": [
+        "NONE",
+        "APPROVAL_REQUIRED",
+        "CONNECTION_LOST",
+        "CONTEXT_LIMIT",
+        "CRASH",
+        "HARD_CONVERSATION_LIMIT",
+        "MISSING_PREREQUISITE",
+        "OWNERSHIP_LOST",
+        "QUOTA_LIMIT",
+        "TOOL_LIMIT",
+        "USER_CANCEL",
+        "USER_PAUSE"
+      ]
+    },
+    "retry_counts": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "interruption_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "\\S"
+    }
+  },
+  "required": [
+    "schema_version",
+    "task_id",
+    "session_id",
+    "owner_generation",
+    "sequence",
+    "updated_at",
+    "original_request",
+    "original_task_ref",
+    "authority_ref",
+    "permissions",
+    "scope_constraints",
+    "state",
+    "repository",
+    "workspace",
+    "branch",
+    "base_revision",
+    "head_revision",
+    "working_tree",
+    "recoverable_changes_ref",
+    "remote_delivery_state",
+    "ledger",
+    "operations",
+    "blockers",
+    "last_confirmed_action",
+    "next_action",
+    "checkpoint_ref",
+    "reason",
+    "retry_counts",
+    "interruption_id"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "const": "COMPLETE"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "ledger": {
+            "items": {
+              "properties": {
+                "state": {
+                  "enum": [
+                    "VERIFIED",
+                    "N/A"
+                  ]
+                }
+              }
+            }
+          },
+          "operations": {
+            "items": {
+              "properties": {
+                "outcome": {
+                  "enum": [
+                    "CONFIRMED_SUCCESS",
+                    "CONFIRMED_FAILURE"
+                  ]
+                }
+              }
+            }
+          },
+          "blockers": {
+            "maxItems": 0
+          },
+          "next_action": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "enum": [
+              "INITIALIZING",
+              "IMPLEMENTING",
+              "VERIFYING",
+              "CHECKPOINTING",
+              "INTEGRATING",
+              "DELIVERING",
+              "RECOVERING"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reason": {
+            "const": "NONE"
+          },
+          "next_action": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "enum": [
+              "COMPLETE"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reason": {
+            "const": "NONE"
+          },
+          "ledger": {
+            "contains": {
+              "properties": {
+                "state": {
+                  "const": "VERIFIED"
+                }
+              },
+              "required": [
+                "state"
+              ]
+            }
+          },
+          "working_tree": {
+            "enum": [
+              "CLEAN",
+              "NOT_APPLICABLE",
+              "DIRTY"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "enum": [
+              "BLOCKED"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reason": {
+            "enum": [
+              "MISSING_PREREQUISITE"
+            ]
+          },
+          "blockers": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "enum": [
+              "WAITING_APPROVAL"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reason": {
+            "enum": [
+              "APPROVAL_REQUIRED"
+            ]
+          },
+          "blockers": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "enum": [
+              "PAUSED"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reason": {
+            "enum": [
+              "USER_PAUSE"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "enum": [
+              "CANCELLED"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reason": {
+            "enum": [
+              "USER_CANCEL"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "enum": [
+              "INTERRUPTED"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reason": {
+            "enum": [
+              "HARD_CONVERSATION_LIMIT",
+              "CONTEXT_LIMIT",
+              "QUOTA_LIMIT",
+              "TOOL_LIMIT",
+              "CRASH",
+              "CONNECTION_LOST",
+              "OWNERSHIP_LOST"
+            ]
+          },
+          "blockers": {
+            "minItems": 1
+          },
+          "interruption_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "enum": [
+              "COMPLETE"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reason": {
+            "enum": [
+              "NONE"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

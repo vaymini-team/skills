@@ -1,0 +1,457 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Execution status v5",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 5
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "session_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "owner_generation": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "state": {
+      "enum": [
+        "INITIALIZING",
+        "IMPLEMENTING",
+        "VERIFYING",
+        "CHECKPOINTING",
+        "INTEGRATING",
+        "DELIVERING",
+        "RECOVERING",
+        "COMPLETE",
+        "BLOCKED",
+        "WAITING_APPROVAL",
+        "PAUSED",
+        "CANCELLED",
+        "INTERRUPTED"
+      ]
+    },
+    "reason": {
+      "enum": [
+        "NONE",
+        "HARD_CONVERSATION_LIMIT",
+        "CONTEXT_LIMIT",
+        "QUOTA_LIMIT",
+        "TOOL_LIMIT",
+        "CRASH",
+        "CONNECTION_LOST",
+        "OWNERSHIP_LOST",
+        "MISSING_PREREQUISITE",
+        "APPROVAL_REQUIRED",
+        "USER_PAUSE",
+        "USER_CANCEL"
+      ]
+    },
+    "remaining_requirement_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "uniqueItems": true
+    },
+    "actionable_work_remaining": {
+      "type": "boolean"
+    },
+    "next_action": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "\\S"
+    },
+    "checkpoint_ref": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "\\S"
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "uniqueItems": true
+    },
+    "prerequisite": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "\\S"
+    }
+  },
+  "required": [
+    "schema_version",
+    "task_id",
+    "session_id",
+    "owner_generation",
+    "sequence",
+    "state",
+    "reason",
+    "remaining_requirement_ids",
+    "actionable_work_remaining",
+    "next_action",
+    "checkpoint_ref",
+    "evidence_refs",
+    "prerequisite"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "const": "COMPLETE"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "remaining_requirement_ids": {
+            "maxItems": 0
+          },
+          "actionable_work_remaining": {
+            "const": false
+          },
+          "reason": {
+            "const": "NONE"
+          },
+          "next_action": {
+            "type": "null"
+          },
+          "prerequisite": {
+            "type": "null"
+          },
+          "evidence_refs": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "actionable_work_remaining": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "state": {
+            "enum": [
+              "INITIALIZING",
+              "IMPLEMENTING",
+              "VERIFYING",
+              "CHECKPOINTING",
+              "INTEGRATING",
+              "DELIVERING",
+              "RECOVERING"
+            ]
+          },
+          "next_action": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "enum": [
+              "BLOCKED",
+              "WAITING_APPROVAL"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "remaining_requirement_ids": {
+            "minItems": 1
+          },
+          "actionable_work_remaining": {
+            "const": false
+          },
+          "prerequisite": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "const": "INTERRUPTED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reason": {
+            "enum": [
+              "HARD_CONVERSATION_LIMIT",
+              "CONTEXT_LIMIT",
+              "QUOTA_LIMIT",
+              "TOOL_LIMIT",
+              "CRASH",
+              "CONNECTION_LOST",
+              "OWNERSHIP_LOST"
+            ]
+          },
+          "actionable_work_remaining": {
+            "const": false
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "enum": [
+              "PAUSED",
+              "CANCELLED"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "actionable_work_remaining": {
+            "const": false
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "enum": [
+              "INITIALIZING",
+              "IMPLEMENTING",
+              "VERIFYING",
+              "CHECKPOINTING",
+              "INTEGRATING",
+              "DELIVERING",
+              "RECOVERING"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reason": {
+            "const": "NONE"
+          },
+          "actionable_work_remaining": {
+            "const": true
+          },
+          "next_action": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "remaining_requirement_ids": {
+            "minItems": 1
+          },
+          "prerequisite": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "enum": [
+              "BLOCKED"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reason": {
+            "enum": [
+              "MISSING_PREREQUISITE"
+            ]
+          },
+          "actionable_work_remaining": {
+            "const": false
+          },
+          "remaining_requirement_ids": {
+            "minItems": 1
+          },
+          "prerequisite": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "enum": [
+              "WAITING_APPROVAL"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reason": {
+            "enum": [
+              "APPROVAL_REQUIRED"
+            ]
+          },
+          "actionable_work_remaining": {
+            "const": false
+          },
+          "remaining_requirement_ids": {
+            "minItems": 1
+          },
+          "prerequisite": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "enum": [
+              "PAUSED"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reason": {
+            "enum": [
+              "USER_PAUSE"
+            ]
+          },
+          "actionable_work_remaining": {
+            "const": false
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "enum": [
+              "CANCELLED"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reason": {
+            "enum": [
+              "USER_CANCEL"
+            ]
+          },
+          "actionable_work_remaining": {
+            "const": false
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "enum": [
+              "INTERRUPTED"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reason": {
+            "enum": [
+              "HARD_CONVERSATION_LIMIT",
+              "CONTEXT_LIMIT",
+              "QUOTA_LIMIT",
+              "TOOL_LIMIT",
+              "CRASH",
+              "CONNECTION_LOST",
+              "OWNERSHIP_LOST"
+            ]
+          },
+          "actionable_work_remaining": {
+            "const": false
+          },
+          "remaining_requirement_ids": {
+            "minItems": 1
+          },
+          "prerequisite": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "enum": [
+              "COMPLETE"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reason": {
+            "enum": [
+              "NONE"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
