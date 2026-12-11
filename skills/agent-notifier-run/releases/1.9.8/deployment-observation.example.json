@@ -1,0 +1,55 @@
+{
+  "instance": "TEST",
+  "target_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "dispatch_paused": false,
+  "observed_at": "UNKNOWN",
+  "services": {
+    "supervisor": {
+      "root": "C:\\test\\supervisor",
+      "process_root": "C:\\test\\supervisor",
+      "port": 47911,
+      "instance": "TEST",
+      "installed_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "running_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "inventory_verified": true,
+      "ready": true,
+      "identity_evidence": "live receipt"
+    },
+    "observer": {
+      "root": "C:\\test\\observer",
+      "process_root": "C:\\test\\observer",
+      "port": 47912,
+      "instance": "TEST",
+      "installed_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "running_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "inventory_verified": true,
+      "ready": true,
+      "identity_evidence": "live receipt"
+    }
+  },
+  "browser_routes": {
+    "chromium": {
+      "installed_build_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "loaded_build_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "observer_port": 47912,
+      "package_root": "C:\\test\\edge",
+      "pairing_verified": true,
+      "content_script_fresh": true,
+      "checkin_evidence": "fresh host probe"
+    }
+  },
+  "skills": {
+    "run": {
+      "version": "1.9.8",
+      "manifest_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "integrity_verified": true,
+      "loaded_evidence": "worker readback"
+    },
+    "developer": {
+      "version": "30.4.6",
+      "manifest_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "integrity_verified": true,
+      "loaded_evidence": "worker readback"
+    }
+  }
+}
