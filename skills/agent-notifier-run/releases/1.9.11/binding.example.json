@@ -1,0 +1,29 @@
+{
+  "repository": "vaymini-team/VayMini-Agent-Notifier-test-Sandbox",
+  "repository_id": 1461125112,
+  "integration_branch": "sandbox-dev",
+  "protected_reference": "sandbox-main",
+  "slack_channel_name": "agent-notifier-test",
+  "supervisor_port": 47911,
+  "observer_port": 47912,
+  "schema": 3,
+  "run_id": null,
+  "slack_channel_id": null,
+  "slack_workspace_id": null,
+  "supervisor_instance": null,
+  "observer_instance": null,
+  "source_sha": null,
+  "host_capacity": null,
+  "agents": [],
+  "evidence": {
+    "repository": null,
+    "slack": null,
+    "instances": null,
+    "credentials": null,
+    "isolation": null,
+    "roster": null,
+    "capacity": null,
+    "authority": null
+  },
+  "browser_connections": []
+}
