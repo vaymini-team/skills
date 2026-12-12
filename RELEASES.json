@@ -201,6 +201,22 @@
       "entrypoint": "skills/agent-notifier-run/releases/1.9.13/SKILL.md",
       "package_path": "packages/agent-notifier-run-skill-v1.9.13.zip",
       "package_sha256": "d266cad72eda6ba01eb4eac63f667324d92a84eb513b1f8fa67b7bfe974e7d7a"
+    },
+    {
+      "skill_id": "end-to-end-implementation",
+      "version": "30.4.11",
+      "source_path": "skills/end-to-end-implementation/releases/30.4.11/",
+      "entrypoint": "skills/end-to-end-implementation/releases/30.4.11/SKILL.md",
+      "package_path": "packages/end-to-end-implementation-v30.4.11.zip",
+      "package_sha256": "f950408fcd33ae62541f926faced5821407080e352185c854636f2481111ed41"
+    },
+    {
+      "skill_id": "agent-notifier-run",
+      "version": "1.9.14",
+      "source_path": "skills/agent-notifier-run/releases/1.9.14/",
+      "entrypoint": "skills/agent-notifier-run/releases/1.9.14/SKILL.md",
+      "package_path": "packages/agent-notifier-run-skill-v1.9.14.zip",
+      "package_sha256": "748e960522a2e9e785351da3dff7db0175384c203d9290c746d1a2731d83f01d"
     }
   ]
 }

@@ -1,0 +1,39 @@
+{
+  "contract_version": "1.0.0",
+  "assignment_id": "assignment-1",
+  "run_id": "run-1",
+  "run_plan_digest": "2222222222222222222222222222222222222222222222222222222222222222",
+  "ticket": 42,
+  "agent_id": "a1",
+  "session_id": "s1",
+  "mode": "TEST",
+  "speed": "FAST",
+  "route": "browser",
+  "repository": "vaymini-team/VayMini-Agent-Notifier-test-Sandbox",
+  "repository_id": 1461125112,
+  "integration_branch": "sandbox-dev",
+  "protected_refs": [
+    "sandbox-main"
+  ],
+  "base_sha": "3333333333333333333333333333333333333333",
+  "workspace": "C:\\Users\\mojo\\Desktop\\workspace\\agent-notifier-temp-workspace\\run-1\\ticket-42",
+  "slack_workspace_id": "TEXAMPLE123",
+  "slack_channel_id": "CEXAMPLE123",
+  "finalizer": "supervisor",
+  "operations": [
+    "read",
+    "edit",
+    "test",
+    "commit",
+    "checkpoint",
+    "cleanup"
+  ],
+  "authority_ref": "ILLUSTRATIVE-NOT-AUTHORITY",
+  "developer_pin": {
+    "skill_id": "end-to-end-implementation",
+    "version": "30.4.2",
+    "manifest_sha256": "90050269591a92d6a0012d91623bdd8a0931672d5bae93ebf5d782191df1a9e2",
+    "contract_version": "1.0.0",
+    "contract_sha256": "571a2c020a2065556f9ed048bd3b497d738d45d15a0cad09ff51904197335ec5"
+  }
+}
