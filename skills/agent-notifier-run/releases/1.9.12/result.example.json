@@ -1,0 +1,11 @@
+{
+  "contract_version": "1.0.0",
+  "assignment_digest": "1241b93d5086d19265834ac7e12403e7ce20bdcc251ccba12586af15dfc2afd6",
+  "assignment_id": "assignment-1",
+  "outcome": "CANDIDATE_READY",
+  "candidate_sha": "4444444444444444444444444444444444444444",
+  "evidence": [
+    "ILLUSTRATIVE-CHECK-RECEIPT"
+  ],
+  "cleanup_status": "pending"
+}
