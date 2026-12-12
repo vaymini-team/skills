@@ -1,0 +1,24 @@
+{
+  "schema": 3,
+  "repository": "vaymini-team/VayMini-Agent-Notifier-test-Sandbox",
+  "repository_id": 1461125112,
+  "integration_branch": "sandbox-dev",
+  "protected_reference": "sandbox-main",
+  "slack_channel_name": "agent-notifier-test",
+  "slack_channel_id": null,
+  "supervisor_port": 47911,
+  "observer_port": 47912,
+  "allowed_wave_sizes": [
+    2,
+    4,
+    6,
+    8,
+    10
+  ],
+  "default_route": "browser-only",
+  "production_port": 47811,
+  "production_repository": "vaymini-team/VayMini-Agent-Notifier",
+  "production_root": "C:\\Users\\mojo\\Desktop\\workspace\\agent-notifier",
+  "default_browser_method": "edge-cdp",
+  "temporary_workspace_root": "C:\\Users\\mojo\\Desktop\\workspace\\agent-notifier-temp-workspace"
+}
