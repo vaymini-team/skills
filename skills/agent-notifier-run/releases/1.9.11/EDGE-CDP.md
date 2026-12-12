@@ -1,6 +1,6 @@
-# Existing Microsoft Edge CDP window — v1.9.10
+# Existing Microsoft Edge CDP window — v1.9.11
 
-**Mandatory active-run boundary:** [ACTIVE-RUN-MONITORING.md](ACTIVE-RUN-MONITORING.md) takes precedence over operator polling, recovery, diagnostics and cleanup examples while a run is active. Immediately after launch/resume acceptance, observe saved log files only; no operator commands until verified terminal or durable pause evidence (except explicit owner Stop or urgent safety action).
+**Mandatory active-run boundary:** [ACTIVE-RUN-MONITORING.md](ACTIVE-RUN-MONITORING.md) takes precedence over operator polling, recovery, diagnostics and cleanup examples while a run is active. For an owner request to start and stop, use the one-step headless launch, return its receipt and end the turn immediately; do not monitor. For explicitly requested active-run monitoring only, read saved log files without commands. See the binding precedence in ACTIVE-RUN-MONITORING.md.
 
 **Native compatibility:** Read [SUPERVISOR-COMPATIBILITY.md](SUPERVISOR-COMPATIBILITY.md) first for TEST/OPERATE. Strict managed schemas, adapter calls and structured result requirements below apply only to strict managed mode. Native compatibility uses installed Supervisor controls and real native receipts; common authority, identity, evidence, recovery and cleanup safeguards still apply. The only workspace exception is the narrow verified installed QA scratch exception described there.
 

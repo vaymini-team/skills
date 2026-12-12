@@ -5,7 +5,7 @@ NOW=dt.datetime(2026,12,11,12,0,tzinfo=dt.timezone.utc)
 SHA='a'*40; FIX='b'*40; HASH='c'*64
 
 def fixture():
-    p={'instance':'TEST','target_sha':SHA,'fix_inventory_complete':True,'approval_evidence':'approved release #141','required_fix_shas':[FIX], 'execution_route':'browser','services':{},'browser_routes':{'chromium':{'build_sha256':HASH,'package_root':r'C:\test\edge'}},'skills':{'run':{'version':'1.9.10','manifest_sha256':HASH},'developer':{'version':'30.4.8','manifest_sha256':HASH}}}
+    p={'instance':'TEST','target_sha':SHA,'fix_inventory_complete':True,'approval_evidence':'approved release #141','required_fix_shas':[FIX], 'execution_route':'browser','services':{},'browser_routes':{'chromium':{'build_sha256':HASH,'package_root':r'C:\test\edge'}},'skills':{'run':{'version':'1.9.11','manifest_sha256':HASH},'developer':{'version':'30.4.8','manifest_sha256':HASH}}}
     o={'instance':'TEST','target_sha':SHA,'dispatch_paused':True,'observed_at':NOW.isoformat(),'services':{},'browser_routes':{'chromium':{'installed_build_sha256':HASH,'loaded_build_sha256':HASH,'observer_port':47912,'package_root':r'C:\test\edge','pairing_verified':True,'content_script_fresh':True,'checkin_evidence':'fresh host probe'}},'skills':{}}
     for role,port in [('supervisor',47911),('observer',47912)]:
         root='C:\\test\\'+role;p['services'][role]={'root':root};o['services'][role]={'root':root,'process_root':root,'port':port,'instance':'TEST','installed_sha':SHA,'running_sha':SHA,'inventory_verified':True,'ready':True,'identity_evidence':'live receipt'}
