@@ -1,0 +1,27 @@
+{
+  "agent": null,
+  "browser_instance": null,
+  "cdp": {
+    "endpoint": null,
+    "pid": null,
+    "process_started_at": null
+  },
+  "conversation_id": null,
+  "driver": "playwright",
+  "environment": "TEST",
+  "evidence": {
+    "endpoint": null,
+    "isolation": null,
+    "pairing": null,
+    "profile": null,
+    "route_support": null,
+    "target": null,
+    "window": null
+  },
+  "extension_id": null,
+  "method": "edge-cdp",
+  "observer_instance": null,
+  "profile_id": null,
+  "target_id": null,
+  "window_id": null
+}
