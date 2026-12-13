@@ -1,0 +1,34 @@
+{
+  "instance": "TEST",
+  "target_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "fix_inventory_complete": false,
+  "approval_evidence": "UNKNOWN",
+  "required_fix_shas": [
+    "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  ],
+  "execution_route": "browser",
+  "services": {
+    "supervisor": {
+      "root": "C:\\test\\supervisor"
+    },
+    "observer": {
+      "root": "C:\\test\\observer"
+    }
+  },
+  "browser_routes": {
+    "chromium": {
+      "build_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "package_root": "C:\\test\\edge"
+    }
+  },
+  "skills": {
+    "run": {
+      "version": "1.9.10",
+      "manifest_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+    },
+    "developer": {
+      "version": "30.4.8",
+      "manifest_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+    }
+  }
+}
