@@ -1,0 +1,238 @@
+{
+  "repository": "vaymini-team/skills",
+  "visibility": "public",
+  "releases": [
+    {
+      "skill_id": "agent-notifier-run",
+      "version": "1.8.7",
+      "source_path": "skills/agent-notifier-run/releases/1.8.7/",
+      "entrypoint": "skills/agent-notifier-run/releases/1.8.7/SKILL.md",
+      "package_path": "packages/agent-notifier-run-skill-v1.8.7.zip",
+      "package_sha256": "96f9c2f6f2a95a689803a5edbbf60dab4c283c6279b730aa886f7f17215a7e10"
+    },
+    {
+      "skill_id": "end-to-end-implementation",
+      "version": "30.4.2",
+      "source_path": "skills/end-to-end-implementation/releases/30.4.2/",
+      "entrypoint": "skills/end-to-end-implementation/releases/30.4.2/SKILL.md",
+      "package_path": "packages/end-to-end-implementation-v30.4.2.zip",
+      "package_sha256": "92071624d08320c2fa9832546c7322b21340cec732bf4e614ec384a76e51f49b"
+    },
+    {
+      "skill_id": "ticket-creation",
+      "version": "1.3.3",
+      "source_path": "skills/ticket-creation/releases/1.3.3/",
+      "entrypoint": "skills/ticket-creation/releases/1.3.3/SKILL.md",
+      "package_path": "packages/ticket-creation-skill-v1.3.3.zip",
+      "package_sha256": "c2a379b176adbe82c3d41562495bac52daf47d3fe3d4876131cfaa5d7d7e08bb"
+    },
+    {
+      "skill_id": "agent-notifier-run",
+      "version": "1.8.8",
+      "source_path": "skills/agent-notifier-run/releases/1.8.8/",
+      "entrypoint": "skills/agent-notifier-run/releases/1.8.8/SKILL.md",
+      "package_path": "packages/agent-notifier-run-skill-v1.8.8.zip",
+      "package_sha256": "f6157f7fb97ae72a00b807102abe5bc0d966c28b99378b146264125e4a7276b8"
+    },
+    {
+      "skill_id": "agent-notifier-run",
+      "version": "1.8.9",
+      "source_path": "skills/agent-notifier-run/releases/1.8.9/",
+      "entrypoint": "skills/agent-notifier-run/releases/1.8.9/SKILL.md",
+      "package_path": "packages/agent-notifier-run-skill-v1.8.9.zip",
+      "package_sha256": "ed3fe3593d7b83f351d21f5fe2fe48a501a63109521223ca5ded2e7ab173ae6a"
+    },
+    {
+      "skill_id": "agent-notifier-run",
+      "version": "1.9.0",
+      "source_path": "skills/agent-notifier-run/releases/1.9.0/",
+      "entrypoint": "skills/agent-notifier-run/releases/1.9.0/SKILL.md",
+      "package_path": "packages/agent-notifier-run-skill-v1.9.0.zip",
+      "package_sha256": "79b6775fb5737b2cccaea9d63b6a35679691659270d1ac3c96f13f483f3d98a6"
+    },
+    {
+      "skill_id": "agent-notifier-run",
+      "version": "1.9.1",
+      "source_path": "skills/agent-notifier-run/releases/1.9.1/",
+      "entrypoint": "skills/agent-notifier-run/releases/1.9.1/SKILL.md",
+      "package_path": "packages/agent-notifier-run-skill-v1.9.1.zip",
+      "package_sha256": "7fb6062656e994cee18e59934d9c6f909083e16622cce87c84a8ac18a773443c"
+    },
+    {
+      "skill_id": "independent-code-review",
+      "version": "1.0.0",
+      "source_path": "skills/independent-code-review/releases/1.0.0/",
+      "entrypoint": "skills/independent-code-review/releases/1.0.0/SKILL.md",
+      "package_path": "packages/independent-code-review-v1.0.0.zip",
+      "package_sha256": "a404dd9b243d35832aebdd17d84b960dbe3250b11d50807bd3e262f64000579b"
+    },
+    {
+      "skill_id": "independent-code-review",
+      "version": "1.0.1",
+      "source_path": "skills/independent-code-review/releases/1.0.1/",
+      "entrypoint": "skills/independent-code-review/releases/1.0.1/SKILL.md",
+      "package_path": "packages/independent-code-review-v1.0.1.zip",
+      "package_sha256": "14bf23548a99c1d5431befd9e69afe9d1eddc90f1e49e0fc74b03d0da22930b2"
+    },
+    {
+      "skill_id": "agent-notifier-run",
+      "version": "1.9.4",
+      "source_path": "skills/agent-notifier-run/releases/1.9.4/",
+      "entrypoint": "skills/agent-notifier-run/releases/1.9.4/SKILL.md",
+      "package_path": "packages/agent-notifier-run-skill-v1.9.4.zip",
+      "package_sha256": "7b56ff6b89730b015c36fabaad03aa4490a6cffb7d282d72d4ee24a5a8a7b98c"
+    },
+    {
+      "skill_id": "independent-code-review",
+      "version": "1.1.1",
+      "source_path": "skills/independent-code-review/releases/1.1.1/",
+      "entrypoint": "skills/independent-code-review/releases/1.1.1/SKILL.md",
+      "package_path": "packages/independent-code-review-v1.1.1.zip",
+      "package_sha256": "c7a59186901b8791ab16d296c41925540612b91902c8233a16d898e975f08bd8"
+    },
+    {
+      "skill_id": "agent-notifier-run",
+      "version": "1.9.5",
+      "source_path": "skills/agent-notifier-run/releases/1.9.5/",
+      "entrypoint": "skills/agent-notifier-run/releases/1.9.5/SKILL.md",
+      "package_path": "packages/agent-notifier-run-skill-v1.9.5.zip",
+      "package_sha256": "31160c5c321515ba91185155840dbeef5e9ff09d968059f371f3bcfa0a7a94cb"
+    },
+    {
+      "skill_id": "end-to-end-implementation",
+      "version": "30.4.5",
+      "source_path": "skills/end-to-end-implementation/releases/30.4.5/",
+      "entrypoint": "skills/end-to-end-implementation/releases/30.4.5/SKILL.md",
+      "package_path": "packages/end-to-end-implementation-v30.4.5.zip",
+      "package_sha256": "1aae78e0095d8b62987351c0387cea4956ff7c87e2ce788c8fa303cc3aab7083"
+    },
+    {
+      "skill_id": "agent-notifier-run",
+      "version": "1.9.7",
+      "source_path": "skills/agent-notifier-run/releases/1.9.7/",
+      "entrypoint": "skills/agent-notifier-run/releases/1.9.7/SKILL.md",
+      "package_path": "packages/agent-notifier-run-skill-v1.9.7.zip",
+      "package_sha256": "a72c7d346a70acc6a6f25f6c39fc5e9ffba7489054eadd037ea72df5b4d3bd68"
+    },
+    {
+      "skill_id": "end-to-end-implementation",
+      "version": "30.4.6",
+      "source_path": "skills/end-to-end-implementation/releases/30.4.6/",
+      "entrypoint": "skills/end-to-end-implementation/releases/30.4.6/SKILL.md",
+      "package_path": "packages/end-to-end-implementation-v30.4.6.zip",
+      "package_sha256": "35fda252c763ad6d84e5e08cac87d48341bbdc980c37547ae74b3932f4c2568c"
+    },
+    {
+      "skill_id": "agent-notifier-run",
+      "version": "1.9.8",
+      "source_path": "skills/agent-notifier-run/releases/1.9.8/",
+      "entrypoint": "skills/agent-notifier-run/releases/1.9.8/SKILL.md",
+      "package_path": "packages/agent-notifier-run-skill-v1.9.8.zip",
+      "package_sha256": "4b01c0d6633d9e3f3b2e631a94916b609bb4ad6019452adf48af6949332ef538"
+    },
+    {
+      "skill_id": "end-to-end-implementation",
+      "version": "30.4.7",
+      "source_path": "skills/end-to-end-implementation/releases/30.4.7/",
+      "entrypoint": "skills/end-to-end-implementation/releases/30.4.7/SKILL.md",
+      "package_path": "packages/end-to-end-implementation-v30.4.7.zip",
+      "package_sha256": "9459c1eb27193956a061b0f7a541d58c85e1688b8a39fc211299f3decf8bc3fe"
+    },
+    {
+      "skill_id": "agent-notifier-run",
+      "version": "1.9.9",
+      "source_path": "skills/agent-notifier-run/releases/1.9.9/",
+      "entrypoint": "skills/agent-notifier-run/releases/1.9.9/SKILL.md",
+      "package_path": "packages/agent-notifier-run-skill-v1.9.9.zip",
+      "package_sha256": "8bfed447dcf2827e3279049abe43dd275c7ba42aacae48352ae763559d263e6b"
+    },
+    {
+      "skill_id": "end-to-end-implementation",
+      "version": "30.4.8",
+      "source_path": "skills/end-to-end-implementation/releases/30.4.8/",
+      "entrypoint": "skills/end-to-end-implementation/releases/30.4.8/SKILL.md",
+      "package_path": "packages/end-to-end-implementation-v30.4.8.zip",
+      "package_sha256": "36d27e36d93ff1ea597415c29a9a3b3cd1dc506d5d622de1fd7f5dd9de0bac5f"
+    },
+    {
+      "skill_id": "agent-notifier-run",
+      "version": "1.9.10",
+      "source_path": "skills/agent-notifier-run/releases/1.9.10/",
+      "entrypoint": "skills/agent-notifier-run/releases/1.9.10/SKILL.md",
+      "package_path": "packages/agent-notifier-run-skill-v1.9.10.zip",
+      "package_sha256": "90c91a52e0b8d6d56da69f9e305253a69772f4db24fdd56fe6eb0d2a1321731e"
+    },
+    {
+      "skill_id": "agent-notifier-run",
+      "version": "1.9.11",
+      "source_path": "skills/agent-notifier-run/releases/1.9.11/",
+      "entrypoint": "skills/agent-notifier-run/releases/1.9.11/SKILL.md",
+      "package_path": "packages/agent-notifier-run-skill-v1.9.11.zip",
+      "package_sha256": "c55516dbe61fa6f9c60069c496376c7f831b6d8cbafcfb85f3001070788218d7"
+    },
+    {
+      "skill_id": "end-to-end-implementation",
+      "version": "30.4.9",
+      "source_path": "skills/end-to-end-implementation/releases/30.4.9/",
+      "entrypoint": "skills/end-to-end-implementation/releases/30.4.9/SKILL.md",
+      "package_path": "packages/end-to-end-implementation-v30.4.9.zip",
+      "package_sha256": "5ca146d15ab68a7faa556b1f3108b79503ee00a150ba9f71b9885da0602fafca"
+    },
+    {
+      "skill_id": "agent-notifier-run",
+      "version": "1.9.12",
+      "source_path": "skills/agent-notifier-run/releases/1.9.12/",
+      "entrypoint": "skills/agent-notifier-run/releases/1.9.12/SKILL.md",
+      "package_path": "packages/agent-notifier-run-skill-v1.9.12.zip",
+      "package_sha256": "f5c140e6d03e56f77bf629595f24f7fd8bfa01b86d5da03263060a6b5609d2f9"
+    },
+    {
+      "skill_id": "end-to-end-implementation",
+      "version": "30.4.10",
+      "source_path": "skills/end-to-end-implementation/releases/30.4.10/",
+      "entrypoint": "skills/end-to-end-implementation/releases/30.4.10/SKILL.md",
+      "package_path": "packages/end-to-end-implementation-v30.4.10.zip",
+      "package_sha256": "82edc8122179e62b403c2dbfe1aa3e6cc82328a8b6dddf9aa53d0f5b2b0ce5c1"
+    },
+    {
+      "skill_id": "agent-notifier-run",
+      "version": "1.9.13",
+      "source_path": "skills/agent-notifier-run/releases/1.9.13/",
+      "entrypoint": "skills/agent-notifier-run/releases/1.9.13/SKILL.md",
+      "package_path": "packages/agent-notifier-run-skill-v1.9.13.zip",
+      "package_sha256": "d266cad72eda6ba01eb4eac63f667324d92a84eb513b1f8fa67b7bfe974e7d7a"
+    },
+    {
+      "skill_id": "end-to-end-implementation",
+      "version": "30.4.11",
+      "source_path": "skills/end-to-end-implementation/releases/30.4.11/",
+      "entrypoint": "skills/end-to-end-implementation/releases/30.4.11/SKILL.md",
+      "package_path": "packages/end-to-end-implementation-v30.4.11.zip",
+      "package_sha256": "f950408fcd33ae62541f926faced5821407080e352185c854636f2481111ed41"
+    },
+    {
+      "skill_id": "agent-notifier-run",
+      "version": "1.9.14",
+      "source_path": "skills/agent-notifier-run/releases/1.9.14/",
+      "entrypoint": "skills/agent-notifier-run/releases/1.9.14/SKILL.md",
+      "package_path": "packages/agent-notifier-run-skill-v1.9.14.zip",
+      "package_sha256": "748e960522a2e9e785351da3dff7db0175384c203d9290c746d1a2731d83f01d"
+    },
+    {
+      "skill_id": "end-to-end-implementation",
+      "version": "30.4.12",
+      "source_path": "skills/end-to-end-implementation/releases/30.4.12/",
+      "entrypoint": "skills/end-to-end-implementation/releases/30.4.12/SKILL.md",
+      "package_path": "packages/end-to-end-implementation-v30.4.12.zip",
+      "package_sha256": "d2f41a973d704935d0d4f84bace3961f54fcef21d6bef417256d18c687ddad58"
+    },
+    {
+      "skill_id": "agent-notifier-run",
+      "version": "1.9.15",
+      "source_path": "skills/agent-notifier-run/releases/1.9.15/",
+      "entrypoint": "skills/agent-notifier-run/releases/1.9.15/SKILL.md",
+      "package_path": "packages/agent-notifier-run-skill-v1.9.15.zip",
+      "package_sha256": "ba02ea8202126813465add7ad29303c50b0b7a77a7939f4d66f02c11a4a02159"
+    }
+  ]
+}

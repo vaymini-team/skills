@@ -1,0 +1,31 @@
+{
+  "base": "90bccd6a0da02580fc3e5b05c28bafd48c002b28",
+  "archiveHashes": {
+    "packages/end-to-end-implementation-v30.4.12.zip": "d2f41a973d704935d0d4f84bace3961f54fcef21d6bef417256d18c687ddad58",
+    "packages/agent-notifier-run-skill-v1.9.15.zip": "ba02ea8202126813465add7ad29303c50b0b7a77a7939f4d66f02c11a4a02159"
+  },
+  "partHashes": [
+    "a146e9620f01e3b7c9a3e6c49c16ad66ba785428d8e6c1146f04d92245744e29",
+    "7a6d7280fbe588aa9ec2cb442aaa094f89331ad019780fec161af43475fa1dfd",
+    "ceea31977722d28a9d0be64da296eb1a15960c91b774a6505b3bb41d4e631dd3"
+  ],
+  "sourceFiles": {
+    "developer": 125,
+    "run": 1540
+  },
+  "developerPin": {
+    "skill_id": "end-to-end-implementation",
+    "version": "30.4.12",
+    "manifest_sha256": "90840bda62f08e72c4812e4186ac1d40c1a28b06e6cafc4c778737fedc34efe4",
+    "contract_version": "1.0.0",
+    "contract_sha256": "571a2c020a2065556f9ed048bd3b497d738d45d15a0cad09ff51904197335ec5"
+  },
+  "runManifest": "458f4c15555e37274a4eb3b75604306c940c71729dc21c2480afd20a4579de8b",
+  "verifiedSourceBlobMatches": 1665,
+  "localTests": {
+    "developer": 842,
+    "run": 201,
+    "deploymentGateMutations": "20/20"
+  },
+  "scope": "Exact Developer source tested; Run executable test sources and selected/rollback fixture modules reconstructed from verified earlier releases. Full archives remotely reconstructed and checked against exact source blobs. Native Windows local synchronization and full Run ZIP upload still pending."
+}
