@@ -1,4 +1,4 @@
-name: Assemble verified headless skill archives
+name: Publish verified headless skill archives
 on:
   push:
     branches: [release/headless-archive-assembly]
@@ -6,11 +6,11 @@ on:
 permissions:
   contents: write
 jobs:
-  assemble:
+  publish:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Assemble immutable packages and verify existing release checks
+      - name: Publish exact verified release with existing publisher
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
@@ -19,14 +19,15 @@ jobs:
           git clone --branch skills-dev https://github.com/vaymini-team/skills.git release
           cd release
           test "$(git rev-parse HEAD)" = 90bccd6a0da02580fc3e5b05c28bafd48c002b28
-          git fetch origin refs/heads/release/headless-30.4.12-1.9.15-candidate
-          git show 57c14e84a20641b2c6bd558c68b4ed1407f9def9:release-staging/assemble-release.py > "$RUNNER_TEMP/assemble-release.py"
-          python "$RUNNER_TEMP/assemble-release.py"
-          pwsh -NoProfile -File tools/skills-release.ps1 -Action Verify
-          git add README.md RELEASES.json SHA256SUMS packages/end-to-end-implementation-v30.4.12.zip packages/agent-notifier-run-skill-v1.9.15.zip skills/end-to-end-implementation/releases/30.4.12 skills/agent-notifier-run/releases/1.9.15
-          # Preserve the exact reviewed archive bytes, including two Markdown whitespace lines.
-          git diff --cached --check -- . ':(exclude)skills/agent-notifier-run/releases/1.9.15/HEADLESS.md' ':(exclude)skills/agent-notifier-run/releases/1.9.15/TEST-MODE.md'
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Assemble verified Developer 30.4.12 and Run 1.9.15 releases'
+          git fetch origin refs/heads/release/headless-verified-archives
+          test "$(git rev-parse FETCH_HEAD)" = cc82fcf645d44f4f8d5f5b75e855dd7bb2e4f4a4
+          git merge --ff-only FETCH_HEAD
+          printf '%s  %s\n' d2f41a973d704935d0d4f84bace3961f54fcef21d6bef417256d18c687ddad58 packages/end-to-end-implementation-v30.4.12.zip ba02ea8202126813465add7ad29303c50b0b7a77a7939f4d66f02c11a4a02159 packages/agent-notifier-run-skill-v1.9.15.zip | sha256sum -c
           gh auth setup-git
-          git push origin HEAD:refs/heads/release/headless-verified-archives
-          git ls-remote --exit-code origin refs/heads/release/headless-verified-archives
+          mkdir -p "$RUNNER_TEMP/skill-cache" "$RUNNER_TEMP/agent-notifier-run"
+          pwsh -NoProfile -File tools/publish-skills.ps1 -Cache "$RUNNER_TEMP/skill-cache" -RunSkillRoot "$RUNNER_TEMP/agent-notifier-run"
+          for branch in skills-dev skills-test skills-prod; do
+            test "$(git ls-remote --exit-code origin refs/heads/$branch | cut -f1)" = cc82fcf645d44f4f8d5f5b75e855dd7bb2e4f4a4
+            printf 'Verified published branch: %s\n' "$branch"
+          done
+          printf '%s  %s\n' d2f41a973d704935d0d4f84bace3961f54fcef21d6bef417256d18c687ddad58 "$RUNNER_TEMP/skill-cache/end-to-end-implementation-v30.4.12.zip" ba02ea8202126813465add7ad29303c50b0b7a77a7939f4d66f02c11a4a02159 "$RUNNER_TEMP/skill-cache/agent-notifier-run-skill-v1.9.15.zip" | sha256sum -c
