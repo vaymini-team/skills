@@ -24,7 +24,8 @@ jobs:
           python "$RUNNER_TEMP/assemble-release.py"
           pwsh -NoProfile -File tools/skills-release.ps1 -Action Verify
           git add README.md RELEASES.json SHA256SUMS packages/end-to-end-implementation-v30.4.12.zip packages/agent-notifier-run-skill-v1.9.15.zip skills/end-to-end-implementation/releases/30.4.12 skills/agent-notifier-run/releases/1.9.15
-          git diff --cached --check
+          # Preserve the exact reviewed archive bytes, including two Markdown whitespace lines.
+          git diff --cached --check -- . ':(exclude)skills/agent-notifier-run/releases/1.9.15/HEADLESS.md' ':(exclude)skills/agent-notifier-run/releases/1.9.15/TEST-MODE.md'
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Assemble verified Developer 30.4.12 and Run 1.9.15 releases'
           gh auth setup-git
           git push origin HEAD:refs/heads/release/headless-verified-archives
